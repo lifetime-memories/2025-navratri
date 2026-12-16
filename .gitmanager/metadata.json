@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "images": {
+    "IMG-20250929-WA0003.jpg": {
+      "uploadedAt": "2026-12-16T15:39:56.000Z",
+      "width": 720,
+      "height": 1600,
+      "size": 105750
+    },
+    "IMG-20250930-WA0014.jpg": {
+      "uploadedAt": "2026-12-16T15:39:56.000Z",
+      "width": 899,
+      "height": 1599,
+      "size": 150960
+    },
+    "IMG-20251002-WA0001.jpg": {
+      "uploadedAt": "2026-12-16T15:39:56.000Z",
+      "width": 540,
+      "height": 960,
+      "size": 20506
+    },
+    "IMG-20251002-WA0039.jpg": {
+      "uploadedAt": "2026-12-16T15:39:56.000Z",
+      "width": 1280,
+      "height": 960,
+      "size": 142097
+    }
+  }
+}
